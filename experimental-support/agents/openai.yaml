@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experimental-Support · 实验辅助（ES）"
+  short_description: "以实验约束、纠错册和总账保护研究主线，识别跑偏、重复核验与过度工程"
+  default_prompt: "使用 $experimental-support 从总账接续当前研究，按授权处理目标与相关纠错，只在到期或明确要求时复盘。"

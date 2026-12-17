@@ -1,0 +1,4 @@
+interface:
+  display_name: "ES · 实验辅助快捷入口"
+  short_description: "Experimental-Support 的简写入口，按同一套实验约束、纠错与总账规则工作"
+  default_prompt: "使用 $es 从总账找到停止点、相关约束与可执行的下一步，遵守项目复盘周期。"
